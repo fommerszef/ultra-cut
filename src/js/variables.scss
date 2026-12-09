@@ -1,0 +1,38 @@
+// UltraCut palette (see §5 of the build spec)
+$bg: #0e1015;
+$panel: #14161c;
+$surface: #1c1f26;
+$surface-hover: #262a33;
+/** Selected segment / pressed state: neutral, so orange keeps one meaning. */
+$surface-active: #353a46;
+$border: #272b34;
+$border-strong: #353a45;
+
+$text: #f2f3f5;
+$text-dim: #8b929e;
+$text-faint: #5d6470;
+
+/** Orange means "this cuts": the primary action and cut regions only. */
+$accent: #ff5f1f;
+$accent-hover: #ff7a45;
+$accent-soft: rgba(255, 95, 31, 0.16);
+$accent-secondary: #3ecf8e;
+$accent-secondary-soft: rgba(62, 207, 142, 0.18);
+/** Waveform noise-threshold only — cyan-blue complementary to accent orange. */
+$threshold: #2ec4e6;
+$threshold-soft: rgba(46, 196, 230, 0.18);
+$playhead: #ffffff;
+
+/** Checked checkboxes, active chips, toggles: light neutral like Spectrum. */
+$selected: #e8eaee;
+$selected-text: #111318;
+/** Keyboard focus ring. */
+$focus: #4b8cff;
+
+$success: #3ecf8e;
+$warning: #f6d55c;
+$error: #ed553b;
+
+$radius: 6px;
+/** Panel widths below this get the compact layout (icons over labels). */
+$narrow: 360px;

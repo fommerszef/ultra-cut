@@ -1,0 +1,4 @@
+# Place the macOS ffmpeg binary here as a file named exactly `ffmpeg`
+# (no extension), then: chmod +x ffmpeg
+#
+# See ../README.md for download links and bundling notes.

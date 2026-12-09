@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+dist
+yarn-error.log
+.media
+# Per-platform ffmpeg sidecars (download locally — see src/ffmpeg/README.md)
+src/ffmpeg/win/ffmpeg.exe
+src/ffmpeg/mac/ffmpeg
+
